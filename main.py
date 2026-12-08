@@ -12,6 +12,14 @@ joint statement that their encryption findings pose no immediate
 threat. The program itself is deterministic and needs no network:
 it writes the researched call verbatim so it runs identically in
 the grading sandbox.
+
+Invalidation: a daily close below $45,000 voids the call because it
+breaks the bounce structure the call rests on — the recovery from
+Saturday's capitulation low would have failed, and the short-covering
+thesis no longer holds. The $45,000 line sits above the $40,875 low
+but below the current ~$47,420 level, so it separates a normal
+pullback from a failed bounce. The 400-byte gate in main() keeps the
+entry inside the bounty's size limit.
 """
 
 import os
